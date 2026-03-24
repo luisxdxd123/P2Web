@@ -1,0 +1,157 @@
+/* ============================================
+   DISEÑO RESPONSIVO
+   ============================================ */
+
+/* Tablet: 768px - 1024px */
+@media (max-width: 1024px) {
+  .header-inner h1 {
+    font-size: 2rem;
+  }
+
+  .hero-content h2 {
+    font-size: 1.7rem;
+  }
+
+  .articulos-grid {
+    grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
+  }
+}
+
+/* Móvil grande: hasta 768px */
+@media (max-width: 768px) {
+  header {
+    padding: 36px 16px;
+  }
+
+  .header-inner h1 {
+    font-size: 1.6rem;
+  }
+
+  .header-subtitle {
+    font-size: 0.82rem;
+    letter-spacing: 1px;
+  }
+
+  nav ul {
+    justify-content: flex-start;
+    overflow-x: auto;
+    flex-wrap: nowrap;
+    -webkit-overflow-scrolling: touch;
+  }
+
+  nav ul li a {
+    padding: 14px 18px;
+    font-size: 0.88rem;
+    white-space: nowrap;
+  }
+
+  .hero {
+    padding: 50px 16px;
+  }
+
+  .hero-content h2 {
+    font-size: 1.45rem;
+  }
+
+  .hero-content p {
+    font-size: 0.98rem;
+  }
+
+  section {
+    padding: 50px 0;
+  }
+
+  .section-title {
+    font-size: 1.5rem;
+  }
+
+  .articulos-grid {
+    grid-template-columns: 1fr;
+    gap: 16px;
+  }
+
+  .articulo-card {
+    padding: 22px;
+  }
+
+  .tecnologias-lista {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  #form-contacto {
+    gap: 16px;
+  }
+}
+
+/* Móvil pequeño: hasta 480px */
+@media (max-width: 480px) {
+  .header-inner h1 {
+    font-size: 1.3rem;
+  }
+
+  .btn-primary {
+    padding: 12px 26px;
+    font-size: 0.92rem;
+  }
+
+  .section-title {
+    font-size: 1.3rem;
+  }
+
+  footer {
+    font-size: 0.82rem;
+    padding: 22px 14px;
+  }
+}
+
+/* Modo oscuro del sistema */
+@media (prefers-color-scheme: dark) {
+  :root {
+    --color-fondo: #1a1f2e;
+    --color-texto: #e0e6ed;
+    --color-texto-claro: #9aabb8;
+    --color-blanco: #242c3a;
+    --color-borde: #2e3a4a;
+    --sombra: 0 2px 12px rgba(0, 0, 0, 0.4);
+  }
+
+  body {
+    background-color: var(--color-fondo);
+    color: var(--color-texto);
+  }
+
+  .articulo-card {
+    background-color: var(--color-blanco);
+    border-color: var(--color-borde);
+  }
+
+  .form-group input,
+  .form-group textarea {
+    background-color: #2a3545;
+    color: var(--color-texto);
+    border-color: var(--color-borde);
+  }
+
+  .tecnologias-lista li {
+    background-color: #2a3545;
+    border-color: var(--color-borde);
+  }
+
+  .articulo-card .categoria {
+    background-color: #1d3452;
+    border-color: #2e5a7e;
+  }
+}
+
+/* Reducir animaciones para usuarios que lo prefieran */
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    transition: none !important;
+    animation: none !important;
+  }
+
+  html {
+    scroll-behavior: auto;
+  }
+}
